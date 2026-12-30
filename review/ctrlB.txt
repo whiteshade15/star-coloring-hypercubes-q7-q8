@@ -1,0 +1,12 @@
+cas B, Q_2, 3 couleurs: UNSAT 0.0 definition directe None
+   accord sur 4 colorations etoilees
+cas B, Q_4, 5 couleurs: UNSAT 0.0 definition directe None
+   accord sur 115 colorations etoilees
+cas B, Q_4, 6 couleurs: UNSAT 0.0 definition directe None
+   accord sur 400 colorations etoilees
+cas B, Q_4, 7 couleurs: UNSAT 0.1 definition directe None
+   accord sur 400 colorations etoilees
+cas B, Q_6, 6 couleurs: UNSAT 0.4 definition directe None
+cas B, Q_6, 7 couleurs: UNSAT 1.1 definition directe None
+cas B, Q_6, 8 couleurs: SAT 0.0 definition directe True
+cas B, Q_6, 9 couleurs: SAT 0.0 definition directe True

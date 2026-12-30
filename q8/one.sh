@@ -1,0 +1,1 @@
+f=$1; kissat -q -n drat/$f.cnf drat/$f.drat > drat/$f.kis; r=$?; v=$(drat-trim drat/$f.cnf drat/$f.drat -t 3000 | grep -c "s VERIFIED"); echo "$f kissat_exit=$r drat_verified=$v size=$(stat -c %s drat/$f.drat)"; rm drat/$f.drat

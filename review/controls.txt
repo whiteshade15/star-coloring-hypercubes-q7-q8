@@ -1,0 +1,14 @@
+Q_3, 4 couleurs: SAT 0.0 verif directe True
+Q_4, 5 couleurs: SAT 0.0 verif directe True
+Q_5, 6 couleurs: SAT 0.0 verif directe True
+Q_6, 6 couleurs: SAT 0.0 verif directe True
+Q_8, 8 couleurs, 64 sommets fixes: SAT 0.0 verif directe True
+Q_8, 8 couleurs, 32 sommets fixes: SAT 10.2 verif directe True
+Q_3, 3 couleurs (borne inf connue): UNSAT 0.0
+Q_4, 4 couleurs (borne inf connue): UNSAT 0.0
+Q_5, 5 couleurs (borne inf connue): UNSAT 0.2
+Q_6, 5 couleurs (borne inf connue): UNSAT 0.2
+Q_6, 6 couleurs, contraintes B0: UNSAT 0.0 verif directe None
+Q_9, 8 couleurs, coloration explicite: couleurs 8 verif directe True
+plantees acceptees: relecteur 20 /20, auteur 20 /20 ; perturbations: accord des deux encodages avec la verif directe
+Q_4: 3000 colorations, accord {True: 962, False: 2038}

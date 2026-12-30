@@ -1,0 +1,1 @@
+72 tuples 24 orbites ; representants de l'auteur: 24 un par orbite: True

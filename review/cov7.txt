@@ -1,0 +1,3 @@
+directs 5 par blocs 10 blocs complets True
+reunion des orbites = 324 tuples: True disjointes: True
+cas B : attendu 96 trouve 96 True
